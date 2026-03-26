@@ -1,0 +1,33 @@
+/* Typography Design Tokens
+ * Source: Figma — Tokens-2.0---Test (branch: NUN8ksCLgmqSPD5GUNYBfi)
+ * Collections: font-family, font-size, font-weight
+ */
+
+:root {
+  /* font-family */
+  --font-sans: "Noto Sans", sans-serif;
+  --font-mono: "Noto Sans Mono", monospace;
+
+  /* font-size */
+  --font-size-100: 8px;
+  --font-size-200: 10px;
+  --font-size-300: 12px;
+  --font-size-400: 14px;
+  --font-size-500: 16px;
+  --font-size-600: 18px;
+  --font-size-700: 20px;
+  --font-size-800: 22px;
+  --font-size-900: 24px;
+  --font-size-1000: 28px;
+  --font-size-1100: 32px;
+  --font-size-1200: 36px;
+
+  /* font-weight */
+  --weight-100: 100;
+  --weight-200: 200;
+  --weight-300: 300;
+  --weight-400: 400;
+  --weight-500: 500;
+  --weight-600: 600;
+  --weight-700: 700;
+}
