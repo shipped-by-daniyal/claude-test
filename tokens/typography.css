@@ -1,6 +1,6 @@
 /* Typography Design Tokens
  * Source: Figma — Tokens-2.0---Test (branch: NUN8ksCLgmqSPD5GUNYBfi)
- * Collections: font-family, font-size, font-weight
+ * Collections: font-family, font-size, font-weight, line-height
  */
 
 :root {
@@ -30,4 +30,19 @@
   --weight-500: 500;
   --weight-600: 600;
   --weight-700: 700;
+
+  /* line-height */
+  --line-height-100: 11px;
+  --line-height-200: 12px;
+  --line-height-300: 14px;
+  --line-height-400: 16px;
+  --line-height-500: 19px;
+  --line-height-600: 22px;
+  --line-height-700: 25px;
+  --line-height-800: 27px;
+  --line-height-900: 30px;
+  --line-height-1000: 33px;
+  --line-height-1100: 38px;
+  --line-height-1200: 44px;
+  --line-height-1300: 49px;
 }
